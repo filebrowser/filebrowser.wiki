@@ -1,1 +1,3 @@
-Welcome to the roadmap!
+- [ ] Change name to 'caddy-hugo' and directive to 'hugo'
+- [ ] Costum HTML data types in form elements
+- [ ] User roles
