@@ -1,3 +1,4 @@
 - [ ] Change name to 'caddy-hugo' and directive to 'hugo'
 - [ ] Custom HTML data types in form elements
 - [ ] User roles
+- [x] Make errors more explicit
