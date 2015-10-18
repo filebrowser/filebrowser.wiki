@@ -1,7 +1,7 @@
 ### @todo
 
 - [ ] Custom HTML data types in form elements
-- [ ] User roles
+- [ ] User roles and login page
 
 ### @doing
 
