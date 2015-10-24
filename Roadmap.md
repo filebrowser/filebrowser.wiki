@@ -1,10 +1,11 @@
 ### @todo
 
-- [ ] Custom HTML data types in form elements
 - [ ] User roles and login page
 - [ ] Add exceptions to ```SplitCapitalize``` function like YouTube, GitHub, etc.
 
 ### @doing
+
+- [ ] Custom HTML data types in form elements
 
 ### @done
 
