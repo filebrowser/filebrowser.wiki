@@ -2,6 +2,7 @@
 
 - [ ] User roles and login page
 - [ ] Add exceptions to ```SplitCapitalize``` function like YouTube, GitHub, etc.
+- [ ] Add Asciidoc and reStructuredText support
 
 ### @doing
 
