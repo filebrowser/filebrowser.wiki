@@ -1,5 +1,6 @@
 ## Roadmap
 
+- [ ] Generate website 
 - [ ] User roles and login page
 - [ ] Add Asciidoc and reStructuredText support
 - [ ] Custom HTML data types in form elements
