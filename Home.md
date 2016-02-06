@@ -1,7 +1,8 @@
 ## Roadmap
 
 - [ ] Generate website 
-- [ ] User roles and login page
+- [ ] Better Login System
+- [ ] Multi-user and user roles
 - [ ] Add Asciidoc and reStructuredText support
 - [ ] Custom HTML data types in form elements
 - [ ] Rename files and folders (@justrjlewis's idea)
