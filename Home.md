@@ -1,1 +1,1 @@
-This will be the docs for v2.0
+**This are the docs for v2.0**
