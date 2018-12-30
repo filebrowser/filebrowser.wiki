@@ -1,0 +1,1 @@
+There are some different ways you can use to install File Browser on your computer or server. You can choose on the following. After having it installed, take a look at the
