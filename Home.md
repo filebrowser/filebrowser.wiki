@@ -5,7 +5,7 @@
 This is the fastest way for beginners to start using File Browser. Although, there [other ways](./installation) to install it.
 
 - [Download File Browser](https://github.com/filebrowser/filebrowser/releases) and put it on your PATH.
-- Run `filebrowser config init`
+- Run `filebrowser init --scope /path/to/your/files`
 - Run `filebrowser users new -u admin -p admin --perm.admin`
 - Run `filebrowser`
 
